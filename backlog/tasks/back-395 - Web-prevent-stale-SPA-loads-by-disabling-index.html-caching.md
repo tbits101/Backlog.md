@@ -5,12 +5,14 @@ status: To Do
 assignee:
   - '@codex'
 created_date: '2026-02-22 12:32'
+updated_date: '2026-04-06 19:00'
 labels: []
 dependencies: []
 references:
   - src/server/index.ts
   - src/web/index.html
 priority: high
+ordinal: 49000
 ---
 
 ## Description

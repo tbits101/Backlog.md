@@ -4,12 +4,14 @@ title: 'Web UI: Display and edit task type'
 status: To Do
 assignee: []
 created_date: '2026-01-01 23:38'
+updated_date: '2026-04-06 19:00'
 labels:
   - web
 dependencies:
   - task-355.01
 parent_task_id: BACK-355
 priority: medium
+ordinal: 46000
 ---
 
 ## Description

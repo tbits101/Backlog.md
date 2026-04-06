@@ -4,12 +4,14 @@ title: Add label-based filtering to TUI and web UI task list views
 status: To Do
 assignee: []
 created_date: '2026-01-15 20:15'
+updated_date: '2026-04-06 19:00'
 labels:
   - tui
   - web
   - enhancement
 dependencies: []
 priority: medium
+ordinal: 47000
 ---
 
 ## Description

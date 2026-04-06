@@ -5,17 +5,21 @@ status: To Do
 assignee:
   - '@codex'
 created_date: '2025-09-07 19:42'
+updated_date: '2026-04-06 19:00'
 labels:
   - web-ui
   - filters
   - ui
 dependencies: []
 priority: medium
+ordinal: 34000
 ---
 
 ## Description
 
+<!-- SECTION:DESCRIPTION:BEGIN -->
 Add filter controls to the All Tasks page to quickly narrow the list by common fields (status, priority, text). Provide instant updates, a way to clear filters, and persist state in the URL so filters survive navigation/reload.
+<!-- SECTION:DESCRIPTION:END -->
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->

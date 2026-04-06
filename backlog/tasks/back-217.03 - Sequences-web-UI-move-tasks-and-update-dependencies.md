@@ -4,16 +4,19 @@ title: 'Sequences web UI: move tasks and update dependencies'
 status: To Do
 assignee: []
 created_date: '2025-08-23 19:13'
-updated_date: '2025-08-26 16:47'
+updated_date: '2026-04-06 19:00'
 labels:
   - sequences
 dependencies: []
 parent_task_id: BACK-217
+ordinal: 27000
 ---
 
 ## Description
 
+<!-- SECTION:DESCRIPTION:BEGIN -->
 Enable moving tasks within/between sequences; call the move endpoint to update dependencies and refresh state.
+<!-- SECTION:DESCRIPTION:END -->
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->

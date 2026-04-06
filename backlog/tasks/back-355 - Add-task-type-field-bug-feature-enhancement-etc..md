@@ -4,6 +4,7 @@ title: 'Add task type field (bug, feature, enhancement, etc.)'
 status: To Do
 assignee: []
 created_date: '2026-01-01 23:37'
+updated_date: '2026-04-06 19:00'
 labels:
   - enhancement
   - core
@@ -12,6 +13,7 @@ labels:
   - web
 dependencies: []
 priority: medium
+ordinal: 40000
 ---
 
 ## Description
