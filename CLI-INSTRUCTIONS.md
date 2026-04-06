@@ -187,6 +187,61 @@ Full help: `backlog --help`
 
 ---
 
+## Subtasks
+
+Subtasks group closely related work under a parent task. Use subtasks when pieces of work belong to the same logical unit (multiple PRs, layered work) and should be tracked together. Use dependencies (`--depends-on` / `--dep`) when tasks are independent but ordered.
+
+CLI examples:
+
+- Create a subtask of parent 14 (short id):
+
+  `backlog task create -p 14 "Add Login with Google"`
+
+- Create a subtask using full parent ID:
+
+  `backlog task create --parent task-14 "Add Login with Google"`
+
+- Create with additional fields (description, acceptance criteria, notes):
+
+  `backlog task create -p 14 "Implement OAuth" -d "Add OAuth integration" --ac "End-to-end flow works" --notes "Started research"`
+
+- List subtasks for a parent:
+
+  `backlog task list --parent 14`
+
+- View parent and its subtasks:
+
+  `backlog task 14` (shows parent with subtasks list)
+
+Frontmatter and ID rules:
+
+- Subtasks are stored as normal task markdown files with `parent_task_id: TASK-1` in their frontmatter.
+- Parent tasks may list `subtasks:` with child IDs.
+- Subtask IDs are dotted numeric based on the parent: `TASK-1.1`, `TASK-1.2`, etc. Zero-padding follows project config (see `zeroPaddedIds`).
+
+Examples (task markdown):
+
+```
+---
+parent_task_id: TASK-1
+---
+# Subtask title
+```
+
+When to use subtasks vs dependencies:
+
+- Subtasks: tightly related work that belongs under one parent.
+- Dependencies: separate tasks that must run in order or block each other (use `--dep` / `--depends-on`).
+
+Notes:
+
+- The CLI supports `-p` as shorthand for `--parent`.
+- Short numeric parent IDs (e.g., `-p 14`) are accepted and normalized to the canonical ID (e.g., TASK-14).
+
+---
+
+---
+
 ## Sharing & Export
 
 ### Board Export
